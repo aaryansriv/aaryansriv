@@ -6,7 +6,7 @@ Backend • AI • Data • Systems
 </p>
 
 <p align="center">
-<a href="https://linkedin.com/in/your-link"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/aaryan-srivas/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:aaryan.srivas@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white"/></a>
 </p>
 
@@ -53,7 +53,7 @@ Backend • AI • Data • Systems
 </div>
 
 
-## 🚀 Some Tools I’ve Used & Learned
+## 🚀 Overall Tools I’ve Used & Learned
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=python,java,cpp,go,js,sql" />
